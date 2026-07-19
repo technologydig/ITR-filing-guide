@@ -56,4 +56,6 @@ Corrections backed by a link to an official Income Tax Department, CBDT, Gazette
 
 This is an independent community resource, not an official Income Tax Department publication. It provides general educational information, not tax, legal, accounting, or investment advice. You remain responsible for checking your facts and filing correctly.
 
+Some content in this guide was drafted, reviewed, or enriched with AI assistance. AI-generated or AI-assisted material can contain errors, omissions, or outdated interpretations. Independently verify every material tax position, calculation, deadline, and portal instruction against authoritative sources and, where appropriate, with a qualified tax professional before relying on it.
+
 No separate open-content licence is granted at this time. The repository is public for reading and review; normal copyright rules apply.
